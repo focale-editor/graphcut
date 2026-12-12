@@ -1,0 +1,2 @@
+# 📰 GraphCut changelog
+

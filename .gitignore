@@ -1,0 +1,19 @@
+# Local environment and dependency overrides.
+.env
+pubspec_overrides.yaml
+
+# Editors and operating systems.
+.DS_Store
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Dart and Flutter outputs.
+/.dart_tool/
+/build/
+/coverage/
+/pubspec.lock
+/doc/
+**/docs/api/
